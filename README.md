@@ -36,6 +36,7 @@ Maintained by the team behind [GeoBuddy](https://geobuddy.co). Competitors are l
 - [Rankshift](https://rankshift.com/) - Position tracking for AI-powered search.
 - [ZipTie](https://ziptie.ai/) - Brand visibility monitoring across generative AI platforms.
 - [Goodie](https://higoodie.com/) - AI-native GEO optimization and monitoring suite.
+- [Broadcastwell](https://app.broadcastwell.com/why-broadcastwell) - 5 engines (ChatGPT, Claude, Perplexity, Google AI Overviews, Google AI Mode), every answer kept with its date and sources, and a page drafted for each question that leaves you out. $49, $199 or $790 a month.
 
 ## Open source
 
