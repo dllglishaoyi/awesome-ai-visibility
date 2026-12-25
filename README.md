@@ -20,6 +20,7 @@ Maintained by the team behind [GeoBuddy](https://geobuddy.co). Competitors are l
 
 - [GeoBuddy Free Check](https://geobuddy.co/check) - Asks ChatGPT, Claude, Gemini and Perplexity your category questions with web search on; shows mention, position and who was recommended instead. 3 checks/day.
 - [Ahrefs AI Visibility Checker](https://ahrefs.com/ai-visibility-checker) - Brand Radar based checker for ChatGPT, Gemini, Copilot, Perplexity and AI Overviews.
+- [Am I the Answer](https://amitheanswer.com/) - Free check (three buyer questions on ChatGPT and Perplexity) showing whether AI names a local business and who it recommends instead; paid audits available.
 - [Semrush AI Search Visibility Checker](https://www.semrush.com/ai-visibility/) - Free look at ChatGPT, Gemini and AI Overviews visibility.
 - [HubSpot AEO Grader](https://www.hubspot.com/aeo-grader) - Composite score across ChatGPT, Perplexity and Gemini.
 - [LLM Pulse free tools](https://llmpulse.ai/) - Standalone AI visibility report, robots.txt/crawlability checker, llms.txt generator.
